@@ -1,0 +1,101 @@
+{
+  "nextId": 7,
+  "users": [
+    [
+      "1",
+      {
+        "_id": "1",
+        "username": "amishih",
+        "email": "amish@gmail.com",
+        "password": "$2b$12$3uI53OErn7qU8VFPNMfRheO6v3RTq7X2eBI4ChHU3py/AsYDxEcbC",
+        "firstName": "Amishi",
+        "lastName": "H",
+        "role": "admin",
+        "department": "AI",
+        "isActive": true,
+        "createdAt": "2025-09-24T17:29:02.721Z",
+        "updatedAt": "2025-09-24T17:29:02.721Z"
+      }
+    ],
+    [
+      "2",
+      {
+        "_id": "2",
+        "username": "PrewalF",
+        "email": "prewal@gmail.com",
+        "password": "$2b$12$sGRRQSOlYvMgMjZo4BTYPO/4KBmmMli0I8ehmTMbu94oBfuqmvT2W",
+        "firstName": "Prewal",
+        "lastName": "F",
+        "role": "defence_staff",
+        "department": "AI",
+        "isActive": true,
+        "createdAt": "2025-09-25T05:31:54.261Z",
+        "updatedAt": "2025-09-25T05:31:54.261Z"
+      }
+    ],
+    [
+      "3",
+      {
+        "_id": "3",
+        "username": "VShubha",
+        "email": "123@gmail.com",
+        "password": "$2b$12$Hq8jjFQAJIFrhi80jhDawuIuENo5driez58SgIEYjpBAHOXRjheg2",
+        "firstName": "Shubha",
+        "lastName": "V",
+        "role": "defence_staff",
+        "department": "AI",
+        "isActive": true,
+        "createdAt": "2025-09-25T05:43:21.704Z",
+        "updatedAt": "2025-09-25T05:43:21.704Z"
+      }
+    ],
+    [
+      "4",
+      {
+        "_id": "4",
+        "username": "PFD",
+        "email": "12@gmail.com",
+        "password": "$2b$12$Sg4SCpUhyCdJ6JmYGXDczOtCoLJWTTCnlEB0s1h2bUZK.kB2q15JK",
+        "firstName": "Prewal",
+        "lastName": "Fernandes",
+        "role": "defence_staff",
+        "department": "AI",
+        "isActive": true,
+        "createdAt": "2025-09-25T05:45:50.255Z",
+        "updatedAt": "2025-09-25T05:45:50.255Z"
+      }
+    ],
+    [
+      "5",
+      {
+        "_id": "5",
+        "username": "PFF",
+        "email": "1234@gmail.com",
+        "password": "$2b$12$piZdDr0gu0teWW5VlLJJmu7OeC8uCAD.a9nMv49QOlVuzhDpb25tO",
+        "firstName": "Prewal",
+        "lastName": "Fernandes",
+        "role": "admin",
+        "department": "AI",
+        "isActive": true,
+        "createdAt": "2025-09-25T05:56:33.439Z",
+        "updatedAt": "2025-09-25T05:56:33.439Z"
+      }
+    ],
+    [
+      "6",
+      {
+        "_id": "6",
+        "username": "ManasviB",
+        "email": "bmmanasvi3@gmail.com",
+        "password": "$2b$12$hC8qFV/hN4PZG2dLrWIueOkjYNrMOjchjC0l7T7h6Uvr.bErZqgkS",
+        "firstName": "Manasvi",
+        "lastName": "B",
+        "role": "admin",
+        "department": "AI",
+        "isActive": true,
+        "createdAt": "2025-09-25T07:54:00.729Z",
+        "updatedAt": "2025-09-25T07:54:00.729Z"
+      }
+    ]
+  ]
+}
